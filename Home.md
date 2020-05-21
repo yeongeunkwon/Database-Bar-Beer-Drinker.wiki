@@ -32,7 +32,7 @@ The database stores details about 364 bars, 457 beers, 582 drinkers, 100 foods, 
   - the address, city and state, 
   - a license number unique from all other bars, 
   - the opening hours (which may vary from bar to bar), 
-  - the menu - the items sold (mostly beers and a few food items) and their prices 
+  - the menu - beers and food items sold, and their prices 
 - For each drinker: 
   - name, 
   - state of residence, 
