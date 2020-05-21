@@ -7,7 +7,9 @@ Welcome to the Wiki and the main source of documentation for **Bar Beer Drinker*
 
 ## About Bar Beer Drinker
 ### Introduction
-**Bar Beer Drinker** is about a number of fictional bars, beers, and customers ("drinkers") who order the beers and/or food from the bars, and all transactions ("bills") made by any drinkers that occurred at any of the bars between 6 Oct 2018 and 20 Nov 2018. The information is stored on a relational database. The [front-end](https://warm-temple-15359.herokuapp.com/static/index.html) shows several patterns of customer spending, derived from the transaction data, that may be analyzed to provide the bars with helpful business strategies to increase profit. 
+**Bar Beer Drinker** is about a number of fictional bars and how their businesses are currently doing. They sell beer and/or food, some of which are sold at multiple bars. A number of customers ("drinkers") order beers and/or food at any of the bars, for which they are issued a transaction (or a "bill") by the bar. This project explores data in transactions made between 6 Oct 2018 and 20 Nov 2018. All information in this project are fictional. 
+
+Information about the bars, beers, drinkers, and bills are stored in a database that follows the relational database management system. The [front-end](https://warm-temple-15359.herokuapp.com/static/index.html) shows several patterns of customer spending, derived from the transaction data, that may be analyzed to provide the bars with helpful business strategies to increase profit. 
 
 ### Built With
 - Visual Studio Code
@@ -18,15 +20,30 @@ Welcome to the Wiki and the main source of documentation for **Bar Beer Drinker*
 
 ### The Database
 
-The database follows the relational database management system. It contains fictional information about 364 bars, 457 beers, 582 drinkers, 100 foods, and 9462 transactions. 
+The database stores details about 364 bars, 457 beers, 582 drinkers, 100 foods, and 9462 bills, including: 
+- For each bill: 
+  - name of the purchaser (drinker), 
+  - bar that issued the bill, 
+  - the purchased beer and/or food, 
+  - time and date the bill was issued, 
+  - transaction ID unique to the bar, and 
+  - the total amount paid, which equals sum of the prices of items on the bill, plus 7% tax, plus tip
+- For each bar: 
+  - the address, city and state, 
+  - a license number unique from all other bars, 
+  - the opening hours (which may vary from bar to bar), 
+  - the menu - the items sold (mostly beers and a few food items) and their prices 
+- For each drinker: 
+  - name, 
+  - state of residence, 
+  - phone number, and 
+  - bars s/he frequents (which may be multiple bars or none) 
+- For any beer and food items sold at any of the bars: 
+  - name 
+  - for each beer, its manufacturer 
+  - their prices may vary between bars 
 
-The SQL tables store many information about the bars, beers, and drinkers, including: 
-- For each bill: name of its purchaser (the drinker), bar that issued the bill, purchased beer and/or food, time the bill was issued, transaction ID unique to the bar, and the total amount paid (which equals sum of the prices of items on the bill, plus 7% tax, plus tip) 
-- For each bar: its address, city, state, unique license number, opening hours (which vary from bar to bar), menu items (which contains of mostly beverages and a few food items), and their prices 
-- Each drinker's name, state of residence, phone number, and bars frequented by the drinker (which may be multiple bars or none) 
-- The manufacturer for each beer
-
-Information on the database were made to appear as realistic as possible. The bars, beers and drinkers have realistic names that were sourced from the Web. Details of the bills were diversified so that some bars open and close at later times in the day and have peak hours and more diverse menu offerings, some drinkers spent more than other drinkers, and some bills expensive and some other bills cheap. 
+Information on the database were made to appear as realistic as possible. The bars, beers and drinkers have realistic names that were sourced from the Web. Other details were generated with a program written in C++. The bills were diversified so that some bars open and close at later times in the day and have peak hours and more diverse menu offerings, some drinkers spent more than other drinkers, and some bills expensive and some other bills cheap. 
 Information on the database meets the following realistic constraints: 
 - Transactions/bills are only issued when the given bar is open
 - Drinkers only frequent bars in their own state
