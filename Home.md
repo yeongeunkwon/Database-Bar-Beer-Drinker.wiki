@@ -2,7 +2,7 @@ Welcome to the Wiki and the main source of documentation for **Bar Beer Drinker*
 
 ## Wiki Contents
 * [Home](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki): About Bar Beer Drinker: Introduction and database documentation
-* [Bar Beer Drinker Website](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Bar-Beer-Drinker-Website): Using the front-end 
+* [Bar Beer Drinker Website](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Bar-Beer-Drinker-Website): Video tutorial of using the front-end 
 * [SQL queries](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/SQL-queries): List of SQL queries used for Bar Beer Drinker
 
 ## About Bar Beer Drinker
