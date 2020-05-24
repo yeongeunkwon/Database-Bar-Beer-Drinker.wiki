@@ -12,11 +12,11 @@ Welcome to the Wiki and the main source of documentation for **Bar Beer Drinker*
 Information about the bars, beers, drinkers, and bills are stored in a database that follows the relational database management system. The [front-end](https://warm-temple-15359.herokuapp.com/static/index.html) shows several patterns of customer spending, derived from the transaction data, that may be analyzed to provide the bars with helpful business strategies to increase profit. 
 
 ### Built With
-- Visual Studio Code
-- HTML, JavaScript, Python, AngularJS, NodeJS
-- Python packages (pip, easy_install, waitress, wheel, flask, etc.), Python Virtual Environment (venv)
-- SQL, MySQL - for database management
-- Amazon AWS, Heroku - to deploy the front end to the cloud 
+* HTML, JavaScript, Python, AngularJS, NodeJS
+* Python packages (e.g. pip, easy_install, waitress, wheel, flask), Python Virtual Environment (venv)
+* SQL, MySQL - database management
+* Amazon AWS, Heroku - to deploy database and front end to the cloud 
+* Visual Studio Code - IDE
 
 ### The Database
 
