@@ -1,30 +1,12 @@
-This page lists the **SQL queries** used in Bar Beer Drinker. 
+This page lists the **SQL queries** used in Bar Beer Drinker. The queries were written in reference to the [database schema](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Entity-Relationship-Diagram). 
 
-### Contents
-1. [Database Schema](#database-schema)
+## Contents
 1. [Verifying Constraints on the Database](#verifying-constraints)
 1. [The Front-End](#front-end)
 
-<a name="database-schema"/>
-
-### Database Schema 
-The queries were written in reference to the database schema below. The primary key(s) are underlined. 
-
-beer (<u>name</u>, manf) <br>
-bar (<u>name</u>, addr, city, state, license, openingTime, closingTime) <br>
-drinker (<u>name</u>, state, phone) <br>
-food (<u>name</u>) <br>
-frequents (<u>drinker</u>, <u>bar</u>) <br>
-generates (<u>transactionID</u>, <u>bar</u>, <u>drinker</u>) <br>
-item (<u>name</u>) <br>
-likes (<u>drinker</u>, <u>beer</u>) <br>
-orders (<u>transactionID</u>, <u>bar</u>, <u>item</u>) <br>
-sellsResult (<u>bar</u>, <u>item</u>, price) <br>
-transactions (<u>bar</u>, <u>transactionID</u>, date, time, bill, tax, tip, totalPrice) <br>
-
 <a name="verifying-constraints"/>
 
-### Verifying Constraints on the Database
+## Verifying Constraints on the Database
 The following queries were used to verify that the database met the following constraints of realism. If the given constraint is true, the query should return no tuples. 
 
 - **Constraint:** Transactions/bills are only issued when the given bar is open 
