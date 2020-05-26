@@ -31,8 +31,8 @@ The database stores details about 364 bars, 457 beers, 582 drinkers, 100 foods, 
   - for each beer, its manufacturer 
   - their prices may vary between bars 
 
-## Realistic Data 
-Information on the database were made to appear as realistic as possible. The bars, beers and drinkers have realistic names that were sourced from the Web. Other details were generated with a program written in C++. The bills were diversified so that some bars open and close at later times in the day and have peak hours and more diverse menu offerings, some drinkers spent more than other drinkers, and some bills expensive and some other bills cheap. 
+## Realistic Information 
+The data was created to appear as realistic as possible. The bars, beers and drinkers have realistic names that were sourced from the Web. Other details were generated with a program written in C++. The bills were diversified so that some bars open and close at later times in the day and have peak hours and more diverse menu offerings, some drinkers spent more than other drinkers, and some bills expensive and some other bills cheap. 
 Information on the database meets the following realistic constraints: 
 - Transactions/bills are only issued when the given bar is open
 - Drinkers only frequent bars in their own state
