@@ -1,12 +1,12 @@
 Welcome to this Wiki, the main source of documentation for **Bar Beer Drinker**. 
 
 ## Wiki Table of Contents
-* [Home](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki) | Introduction and Information stored on the Database 
+* [Home](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki) | Introduction to the Database 
 * [Bar Beer Drinker Website](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Bar-Beer-Drinker-Website) | Video tutorial of the Front-End 
 * [Entity-Relationship Diagram](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Entity-Relationship-Diagram) | Database Schema and Entity-Relationship Diagram 
 * [SQL queries](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/SQL-queries) | SQL queries used for Bar Beer Drinker
 
-## Information on Database
+## Introduction to Database
 
 The database stores details about 364 bars, 457 beers, 582 drinkers, 100 foods, and 9462 bills, including 
 - For each **bill**: 
