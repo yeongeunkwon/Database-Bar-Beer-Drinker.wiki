@@ -1,10 +1,12 @@
 Welcome to this Wiki, the main source of documentation for **Bar Beer Drinker**. 
 
 ## Wiki Table of Contents
-* [Home](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki) | Introduction to the Database 
+* [Home](#home) | Introduction to the Database 
 * [Bar Beer Drinker Website](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Bar-Beer-Drinker-Website) | Video tutorial of the Front-End 
 * [Entity-Relationship Diagram](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/Entity-Relationship-Diagram) | Database Schema and Entity-Relationship Diagram 
 * [SQL queries](/yeongeunkwon/Database-Bar-Beer-Drinker/wiki/SQL-queries) | SQL queries used for Bar Beer Drinker
+
+<a name="home"/>
 
 ## Introduction to Database
 
@@ -31,7 +33,7 @@ The database stores details about 364 bars, 457 beers, 582 drinkers, 100 foods, 
   - for each beer, its manufacturer 
   - their prices may vary between bars 
 
-## Realistic Information 
+### Realistic Information 
 The data was created to appear as realistic as possible. The bars, beers and drinkers have realistic names that were sourced from the Web. Other details were generated with a program written in C++. The bills were diversified so that some bars open and close at later times in the day and have peak hours and more diverse menu offerings, some drinkers spent more than other drinkers, and some bills expensive and some other bills cheap. 
 Information on the database meets the following realistic constraints: 
 - Transactions/bills are only issued when the given bar is open
