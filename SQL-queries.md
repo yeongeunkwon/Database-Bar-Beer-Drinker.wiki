@@ -44,7 +44,7 @@ and s1.price < s3.price) <br>
 
 <a name="front-end"/>
 
-### The Front End
+## The Front End
 The following queries display graphs and tables of information on the web pages for each bar, beer, and drinker selected on the front-end.
 
 **Drinker Page**
