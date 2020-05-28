@@ -1,5 +1,3 @@
-In this page, you can find the **database schema** and the **entity-relationship diagram** of Bar Beer Drinker. 
-
 ## Contents
 1. [Database Schema](#database-schema)
 1. [Entity-Relationship Diagram](#diagram)
