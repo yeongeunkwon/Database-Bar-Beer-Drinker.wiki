@@ -2,7 +2,7 @@ Welcome to the tutorial on how to use the **Front-End website** of Bar Beer Drin
 
 In this tutorial, you will find what information is in the front-end, and video demonstrations on how to navigate its web-pages. 
 
-## Table of Contents
+## Contents
 1. [What the Website Shows](#what-the-website)
 1. [Video Navigating the Website](#navigating-the-website)
 
@@ -10,9 +10,9 @@ In this tutorial, you will find what information is in the front-end, and video 
 
 ## What the Website Shows
 
-The top menu has three buttons named **Home**, **Beers** and **Drinkers**. Each button redirects you to a page that displays a list of bars, beers, or drinkers, respectively. 
+The top menu has three buttons named **Home**, **Beers** and **Drinkers**. Each button redirects you to a page that displays a **list** of bars, beers, or drinkers, respectively. 
 
-When you click on a bar, a beer or a drinker from the lists, you are redirected to another page that displays details for the particular bar/beer/drinker. The details include bar graphs and tables conveying information about interesting patterns found from the database of customer bills. Different list of information is described, depending on whether you had clicked on a bar, a beer, or a drinker. 
+When you click on a bar, a beer or a drinker from the lists, you are redirected to another page that displays details for the particular bar/beer/drinker. The details include bar graphs and tables conveying information about interesting patterns found from the database of customer bills. Different sets of information is described, depending on whether you had clicked on a bar, a beer, or a drinker. 
 
 For a selected **bar**, the website shows: 
   * its menu, 
