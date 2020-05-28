@@ -1,7 +1,5 @@
 Welcome to the tutorial on how to use the **Front-End website** of Bar Beer Drinker: https://warm-temple-15359.herokuapp.com/static/index.html
 
-In this tutorial, you will find what information is in the front-end, and video demonstrations on how to navigate its web-pages. 
-
 ## Contents
 1. [What the Website Shows](#what-the-website)
 1. [Video Navigating the Website](#navigating-the-website)
