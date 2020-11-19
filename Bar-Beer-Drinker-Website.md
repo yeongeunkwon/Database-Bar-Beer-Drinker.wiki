@@ -1,6 +1,6 @@
 Welcome to the tutorial on how to use the **Front-End website** of Bar Beer Drinker: https://warm-temple-15359.herokuapp.com/static/index.html
 
-The database was deployed to front-end with Amazon RDS, subject to my subscription to Amazon. 
+The website is not live anymore, because my subscription with Amazon RDS, which was used to deploy the database, has been terminated. 
 
 ## Contents
 1. [What the Website Shows](#what-the-website)
